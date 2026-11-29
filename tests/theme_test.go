@@ -4,10 +4,10 @@ import (
 	"encoding/json"
 	"testing"
 
+	sitecontent "github.com/veltylabs/site_content"
+	"github.com/veltylabs/sitetheme"
 	"webtyp.com/fmt"
 	"webtyp.com/image"
-	"github.com/veltylabs/site_content"
-	"github.com/veltylabs/sitetheme"
 )
 
 func sampleContent() sitecontent.Content {
@@ -198,7 +198,7 @@ func TestCase6_JSONLDComplexEscaping(t *testing.T) {
 // landing sirve las imagenes de contenido con image.Responsive, asi que la
 // clave base no aparece tal cual: el src apunta a la variante M y el srcset
 // declara las tres. Los sufijos se leen de image.Variant para no volver a
-// duplicar la escalera aca — que es justo la duplicacion que tinywasm/image
+// duplicar la escalera aca — que es justo la duplicacion que webtyp/image
 // centralizo en Variant.Suffix()/Width().
 func TestCase7_ImageRelativePath(t *testing.T) {
 	c := sampleContent()

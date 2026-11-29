@@ -2,7 +2,7 @@
 
 ## Descripción General
 
-`sitetheme` es el tema estándar de los sitios de clientes en la plataforma Velty. Su función principal es transformar la estructura de contenido editable (`veltylabs/site_content`) en la plantilla `tinywasm/layout/landing`, generando además los artefactos SEO/GEO necesarios (`JSON-LD` y `llms.txt`).
+`sitetheme` es el tema estándar de los sitios de clientes en la plataforma Velty. Su función principal es transformar la estructura de contenido editable (`veltylabs/site_content`) en la plantilla `webtyp/layout/landing`, generando además los artefactos SEO/GEO necesarios (`JSON-LD` y `llms.txt`).
 
 ## Consumidores
 
@@ -15,7 +15,7 @@ Ambos consumidores comparten exactamente el mismo paquete para garantizar que la
 
 ## Razones de Ubicación fuera de `veltylabs/modules/`
 
-Los módulos de dominio en `veltylabs/modules/` tienen prohibido importar renderizadores concretos para mantener agnosticismo visual. `sitetheme`, en cambio, tiene como responsabilidad explícita la integración directa con la plantilla `tinywasm/layout/landing`.
+Los módulos de dominio en `veltylabs/modules/` tienen prohibido importar renderizadores concretos para mantener agnosticismo visual. `sitetheme`, en cambio, tiene como responsabilidad explícita la integración directa con la plantilla `webtyp/layout/landing`.
 
 - `site_content` = Dato agnóstico
 - `sitetheme` = Tema y renderizador concreto
