@@ -14,7 +14,7 @@ require (
 require (
 	webtyp.com/calendar v0.1.0 // indirect
 	webtyp.com/color v0.1.2 // indirect
-	webtyp.com/components v0.8.84 // indirect
+	webtyp.com/components v0.8.85 // indirect
 	webtyp.com/context v0.0.23 // indirect
 	webtyp.com/country v0.0.2 // indirect
 	webtyp.com/crud v0.0.22 // indirect
@@ -29,7 +29,7 @@ require (
 	webtyp.com/js v0.1.8 // indirect
 	webtyp.com/json v0.5.40 // indirect
 	webtyp.com/lang v0.1.24 // indirect
-	webtyp.com/model v0.2.27 // indirect
+	webtyp.com/model v0.2.29 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/orm v0.12.45 // indirect
 	webtyp.com/router v0.5.11 // indirect
