@@ -8,7 +8,7 @@ require (
 	webtyp.com/fmt v1.0.5
 	webtyp.com/html v0.0.30
 	webtyp.com/image v0.1.16
-	webtyp.com/layout v0.3.147
+	webtyp.com/layout v0.3.149
 )
 
 require (
@@ -32,7 +32,7 @@ require (
 	webtyp.com/model v0.2.29 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/orm v0.12.45 // indirect
-	webtyp.com/router v0.5.11 // indirect
+	webtyp.com/router v0.5.14 // indirect
 	webtyp.com/securityevent v0.0.2 // indirect
 	webtyp.com/storage v0.2.8 // indirect
 	webtyp.com/svg v0.3.43 // indirect
