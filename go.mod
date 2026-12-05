@@ -1,6 +1,6 @@
 module github.com/veltylabs/sitetheme
 
-go 1.26.8
+go 1.27.4
 
 require (
 	github.com/veltylabs/site_content v0.2.58
@@ -12,13 +12,14 @@ require (
 )
 
 require (
+	webtyp.com/buildassets v0.0.1 // indirect
 	webtyp.com/calendar v0.1.0 // indirect
 	webtyp.com/color v0.1.2 // indirect
 	webtyp.com/components v0.8.85 // indirect
 	webtyp.com/context v0.0.23 // indirect
 	webtyp.com/country v0.0.2 // indirect
 	webtyp.com/crud v0.0.22 // indirect
-	webtyp.com/css v0.4.37 // indirect
+	webtyp.com/css v0.4.38 // indirect
 	webtyp.com/ddl v0.0.59 // indirect
 	webtyp.com/definitioncheck v0.0.3 // indirect
 	webtyp.com/dom v0.13.34 // indirect
