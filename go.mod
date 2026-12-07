@@ -34,7 +34,7 @@ require (
 	webtyp.com/model v0.2.30 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/orm v0.12.45 // indirect
-	webtyp.com/router v0.5.14 // indirect
+	webtyp.com/router v0.5.16 // indirect
 	webtyp.com/securityevent v0.0.2 // indirect
 	webtyp.com/storage v0.2.9 // indirect
 	webtyp.com/svg v0.3.45 // indirect
