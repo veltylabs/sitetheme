@@ -3,7 +3,7 @@ module github.com/veltylabs/sitetheme
 go 1.27.4
 
 require (
-	github.com/veltylabs/site_content v0.2.70
+	github.com/veltylabs/site_content v0.2.74
 	webtyp.com/escape v0.1.2
 	webtyp.com/fmt v1.0.5
 	webtyp.com/html v0.0.36
