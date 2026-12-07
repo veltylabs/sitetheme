@@ -22,7 +22,7 @@ require (
 	webtyp.com/css v0.4.38 // indirect
 	webtyp.com/ddl v0.0.62 // indirect
 	webtyp.com/definitioncheck v0.0.10 // indirect
-	webtyp.com/dom v0.13.35 // indirect
+	webtyp.com/dom v0.13.37 // indirect
 	webtyp.com/events v0.1.17 // indirect
 	webtyp.com/files v0.0.4 // indirect
 	webtyp.com/filetype v0.1.3 // indirect
