@@ -18,9 +18,9 @@ require (
 	webtyp.com/components v0.8.95 // indirect
 	webtyp.com/context v0.0.23 // indirect
 	webtyp.com/country v0.0.2 // indirect
-	webtyp.com/crud v0.0.34 // indirect
+	webtyp.com/crud v0.0.41 // indirect
 	webtyp.com/css v0.4.39 // indirect
-	webtyp.com/ddl v0.0.62 // indirect
+	webtyp.com/ddl v0.0.64 // indirect
 	webtyp.com/definitioncheck v0.0.14 // indirect
 	webtyp.com/dom v0.13.39 // indirect
 	webtyp.com/events v0.1.17 // indirect
@@ -39,6 +39,7 @@ require (
 	webtyp.com/storage v0.2.9 // indirect
 	webtyp.com/svg v0.3.46 // indirect
 	webtyp.com/time v0.6.8 // indirect
+	webtyp.com/unixid v0.3.6 // indirect
 	webtyp.com/widget v0.6.60 // indirect
 	webtyp.com/widgetstyle v0.0.4 // indirect
 )
