@@ -18,10 +18,10 @@ require (
 	webtyp.com/components v0.8.99 // indirect
 	webtyp.com/context v0.0.23 // indirect
 	webtyp.com/country v0.0.2 // indirect
-	webtyp.com/crud v0.0.47 // indirect
+	webtyp.com/crud v0.0.48 // indirect
 	webtyp.com/css v0.4.42 // indirect
 	webtyp.com/ddl v0.0.64 // indirect
-	webtyp.com/definitioncheck v0.0.16 // indirect
+	webtyp.com/definitioncheck v0.0.17 // indirect
 	webtyp.com/dom v0.13.41 // indirect
 	webtyp.com/events v0.1.22 // indirect
 	webtyp.com/files v0.0.4 // indirect
