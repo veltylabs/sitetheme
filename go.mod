@@ -8,12 +8,12 @@ require (
 	webtyp.com/fmt v1.0.5
 	webtyp.com/html v0.0.36
 	webtyp.com/image v0.1.30
-	webtyp.com/layout v0.3.196
+	webtyp.com/layout v0.3.197
 )
 
 require (
 	webtyp.com/calendar v0.1.1 // indirect
-	webtyp.com/components v0.8.102 // indirect
+	webtyp.com/components v0.8.103 // indirect
 	webtyp.com/country v0.0.6 // indirect
 	webtyp.com/crud v0.0.55 // indirect
 	webtyp.com/ddl v0.0.68 // indirect
