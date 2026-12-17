@@ -8,7 +8,7 @@ require (
 	webtyp.com/fmt v1.0.5
 	webtyp.com/html v0.0.36
 	webtyp.com/image v0.1.30
-	webtyp.com/layout v0.3.185
+	webtyp.com/layout v0.3.186
 )
 
 require (
@@ -18,7 +18,7 @@ require (
 	webtyp.com/components v0.8.99 // indirect
 	webtyp.com/context v0.0.23 // indirect
 	webtyp.com/country v0.0.2 // indirect
-	webtyp.com/crud v0.0.50 // indirect
+	webtyp.com/crud v0.0.51 // indirect
 	webtyp.com/css v0.4.42 // indirect
 	webtyp.com/ddl v0.0.66 // indirect
 	webtyp.com/definitioncheck v0.0.17 // indirect
@@ -33,8 +33,8 @@ require (
 	webtyp.com/lang v0.1.25 // indirect
 	webtyp.com/model v0.2.35 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
-	webtyp.com/orm v0.12.73 // indirect
-	webtyp.com/router v0.5.25 // indirect
+	webtyp.com/orm v0.12.74 // indirect
+	webtyp.com/router v0.5.26 // indirect
 	webtyp.com/securityevent v0.0.10 // indirect
 	webtyp.com/storage v0.2.14 // indirect
 	webtyp.com/svg v0.3.46 // indirect
