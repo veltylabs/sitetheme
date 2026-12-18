@@ -8,17 +8,17 @@ require (
 	webtyp.com/fmt v1.0.5
 	webtyp.com/html v0.0.42
 	webtyp.com/image v0.1.35
-	webtyp.com/layout v0.3.201
+	webtyp.com/layout v0.3.203
 )
 
 require (
 	webtyp.com/calendar v0.1.1 // indirect
-	webtyp.com/components v0.8.103 // indirect
+	webtyp.com/components v0.8.104 // indirect
 	webtyp.com/country v0.0.6 // indirect
 	webtyp.com/crud v0.0.55 // indirect
 	webtyp.com/ddl v0.0.68 // indirect
 	webtyp.com/definitioncheck v0.0.18 // indirect
-	webtyp.com/dom v0.13.47 // indirect
+	webtyp.com/dom v0.13.48 // indirect
 	webtyp.com/events v0.1.23 // indirect
 	webtyp.com/files v0.0.4 // indirect
 	webtyp.com/filetype v0.1.5 // indirect
