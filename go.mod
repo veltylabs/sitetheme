@@ -7,7 +7,7 @@ require (
 	webtyp.com/escape v0.1.2
 	webtyp.com/fmt v1.0.5
 	webtyp.com/html v0.0.42
-	webtyp.com/image v0.1.35
+	webtyp.com/image v0.1.36
 	webtyp.com/layout v0.3.203
 )
 
