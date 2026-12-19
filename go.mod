@@ -14,7 +14,7 @@ require (
 require (
 	webtyp.com/await v0.1.3 // indirect
 	webtyp.com/calendar v0.1.1 // indirect
-	webtyp.com/components v0.8.104 // indirect
+	webtyp.com/components v0.8.105 // indirect
 	webtyp.com/context v0.0.23 // indirect
 	webtyp.com/country v0.0.6 // indirect
 	webtyp.com/crud v0.0.55 // indirect
