@@ -8,7 +8,7 @@ require (
 	webtyp.com/fmt v1.0.5
 	webtyp.com/html v0.0.42
 	webtyp.com/image v0.1.37
-	webtyp.com/layout v0.3.203
+	webtyp.com/layout v0.3.204
 )
 
 require (
