@@ -3,11 +3,11 @@ module github.com/veltylabs/sitetheme
 go 1.27.4
 
 require (
-	github.com/veltylabs/site_content v0.2.90
+	github.com/veltylabs/site_content v0.2.91
 	webtyp.com/escape v0.1.2
 	webtyp.com/fmt v1.0.5
 	webtyp.com/html v0.0.42
-	webtyp.com/image v0.1.37
+	webtyp.com/image v0.1.38
 	webtyp.com/layout v0.3.204
 )
 
@@ -17,7 +17,7 @@ require (
 	webtyp.com/components v0.8.105 // indirect
 	webtyp.com/context v0.0.23 // indirect
 	webtyp.com/country v0.0.6 // indirect
-	webtyp.com/crud v0.0.55 // indirect
+	webtyp.com/crud v0.0.56 // indirect
 	webtyp.com/ddl v0.0.68 // indirect
 	webtyp.com/definitioncheck v0.0.18 // indirect
 	webtyp.com/dom v0.13.48 // indirect
@@ -30,12 +30,12 @@ require (
 	webtyp.com/lang v0.1.25 // indirect
 	webtyp.com/model v0.2.37 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
-	webtyp.com/orm v0.12.78 // indirect
-	webtyp.com/router v0.5.28 // indirect
-	webtyp.com/securityevent v0.0.12 // indirect
+	webtyp.com/orm v0.12.79 // indirect
+	webtyp.com/router v0.5.29 // indirect
+	webtyp.com/securityevent v0.0.13 // indirect
 	webtyp.com/storage v0.2.16 // indirect
 	webtyp.com/svg v0.3.56 // indirect
-	webtyp.com/time v0.6.8 // indirect
-	webtyp.com/unixid v0.3.7 // indirect
+	webtyp.com/time v0.6.9 // indirect
+	webtyp.com/unixid v0.3.8 // indirect
 	webtyp.com/widget v0.6.61 // indirect
 )
