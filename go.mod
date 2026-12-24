@@ -8,7 +8,7 @@ require (
 	webtyp.com/fmt v1.0.6
 	webtyp.com/html v0.0.42
 	webtyp.com/image v0.1.40
-	webtyp.com/layout v0.3.214
+	webtyp.com/layout v0.3.215
 )
 
 require (
@@ -19,7 +19,7 @@ require (
 	webtyp.com/country v0.0.10 // indirect
 	webtyp.com/crud v0.0.65 // indirect
 	webtyp.com/ddl v0.0.69 // indirect
-	webtyp.com/definitioncheck v0.0.20 // indirect
+	webtyp.com/definitioncheck v0.0.21 // indirect
 	webtyp.com/dom v0.13.48 // indirect
 	webtyp.com/events v0.1.24 // indirect
 	webtyp.com/files v0.0.4 // indirect
