@@ -6,9 +6,9 @@ require (
 	github.com/veltylabs/site_content v0.2.102
 	webtyp.com/escape v0.1.2
 	webtyp.com/fmt v1.0.6
-	webtyp.com/html v0.0.46
+	webtyp.com/html v0.0.47
 	webtyp.com/image v0.1.46
-	webtyp.com/layout v0.4.11
+	webtyp.com/layout v0.4.12
 )
 
 require (
